@@ -1,0 +1,16 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>نواچت</title><link rel="stylesheet" href="style.css">
+<div id="bg"><div id="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<main id="login">
+<h1>نواچت</h1>
+<section><h3>ورود عادی</h3><p>در ربات تلگرام /start بزنید.</p><input id="tg" inputmode="numeric" placeholder="آیدی عددی تلگرام"><input id="code" inputmode="numeric" maxlength="10" placeholder="کد ۱۰ رقمی"><button data-in="normal">ورود</button><button data-in="guest">مهمان (۱ ساعت)</button></section>
+<section><h3>ورود پرو</h3><input id="username" placeholder="نام کاربری"><input id="password" type="password" placeholder="رمز عبور"><button data-in="pro">ورود پریمیوم</button></section>
+<section id="ownerBox" hidden><h3>راه‌اندازی مالک</h3><input id="phone" placeholder="شماره مالک"><input id="ocode" placeholder="کد ربات (آیدی مالک)"><button data-in="owner">ثبت مالک</button></section>
+</main>
+<div id="app" hidden>
+<aside><header><input id="search" placeholder="جست‌وجو"><button id="new">＋</button><button id="set">⚙</button></header><div id="ad">تبلیغ: با پریمیوم، تبلیغات حذف می‌شود.</div><ul id="list"></ul></aside>
+<article><header><button id="back">▶</button><div><b id="title">یک گفت‌وگو را انتخاب کنید</b><small id="status"></small></div><button id="link" hidden>لینک دعوت</button></header>
+<div id="msgs"></div><div id="replying" hidden></div>
+<footer><button id="stk">★</button><textarea id="text" rows="1" placeholder="پیام"></textarea><button id="mic">🎤</button><button id="go">ارسال</button></footer></article>
+</div>
+<dialog id="dlg"></dialog><div id="toast"></div>
+<script src="/socket.io/socket.io.js"></script><script src="app.js"></script></html>
